@@ -1,0 +1,14 @@
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\bin\Debug\net10.0\ListaDeExercicios.02.Decisao.exe
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\bin\Debug\net10.0\ListaDeExercicios.02.Decisao.deps.json
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\bin\Debug\net10.0\ListaDeExercicios.02.Decisao.runtimeconfig.json
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\bin\Debug\net10.0\ListaDeExercicios.02.Decisao.dll
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\bin\Debug\net10.0\ListaDeExercicios.02.Decisao.pdb
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\obj\Debug\net10.0\ListaDeExercicios.02.Decisao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\obj\Debug\net10.0\ListaDeExercicios.02.Decisao.AssemblyInfoInputs.cache
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\obj\Debug\net10.0\ListaDeExercicios.02.Decisao.AssemblyInfo.cs
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\obj\Debug\net10.0\ListaDeExercicios.02.Decisao.csproj.CoreCompileInputs.cache
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\obj\Debug\net10.0\ListaDeExercicios.02.Decisao.dll
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\obj\Debug\net10.0\refint\ListaDeExercicios.02.Decisao.dll
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\obj\Debug\net10.0\ListaDeExercicios.02.Decisao.pdb
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\obj\Debug\net10.0\ListaDeExercicios.02.Decisao.genruntimeconfig.cache
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Programação de Computadores (PRC)\ListaDeExercicios02Decisao\ListaDeExercicios.02.Decisao\obj\Debug\net10.0\ref\ListaDeExercicios.02.Decisao.dll
